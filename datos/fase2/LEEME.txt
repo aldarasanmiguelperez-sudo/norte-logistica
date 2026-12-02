@@ -1,0 +1,59 @@
+NORTE LOGÍSTICA · DATOS DE LA FASE 2 (gastos e ingresos)
+=========================================================
+
+Datos ficticios para un proyecto de aprendizaje. Cualquier parecido con empresas
+reales es pura casualidad. Los precios son orientativos e inventados.
+
+Periodo: del 01/11/2025 al 31/10/2026 (el mismo año que la fase 1).
+Como siempre, los datos pueden traer fallos. ¡A buscarlos! 😉
+
+
+ARCHIVOS
+--------
+
+1. gastos_generales.xlsx  (departamento de Administración)
+   id_gasto ........... código del gasto
+   fecha .............. fecha del cargo
+   categoria .......... Personal, Seguros, Financiación, Nave, Suministros,
+                        Servicios o Peajes
+   concepto ........... qué es exactamente
+   proveedor .......... a quién se le paga
+   importe_sin_iva .... euros, sin IVA
+   tipo_iva ........... % de IVA del gasto (0 si no lleva: sueldos,
+                        Seguridad Social y seguros, que están exentos)
+   tipo ............... Fijo (se paga igual cada mes) o Variable (depende
+                        de la actividad)
+
+   Notas:
+   - Personal: sueldos (14 pagas: las extra se pagan en julio y diciembre),
+     Seguridad Social a cargo de la empresa (tipos de 2025 y 2026:
+     contingencias comunes 23,60 %, desempleo 5,50 % indefinidos / 6,70 %
+     temporales, FOGASA 0,20 %, formación 0,60 %, MEI 0,67 % en 2025 y
+     0,75 % en 2026, y accidentes de trabajo aproximado según el puesto)
+     y dietas de los conductores.
+   - El GASOIL y el MANTENIMIENTO NO están aquí: ya los tienes en
+     repostajes.csv y mantenimiento.xlsx (fase 1). ¡No los cuentes dos veces!
+
+2. facturas_rutas.csv  (departamento Comercial)
+   Las RUTAS REGULARES: contratos fijos con algunos clientes, que se facturan
+   una vez al mes (el último día del mes). Es la parte más grande de los
+   ingresos de Norte Logística.
+   id_factura, fecha, id_cliente (llave hacia clientes.xlsx), ruta,
+   importe_sin_iva (euros, sin IVA), tipo_iva
+
+3. presupuestos_frigorifico.xlsx  (Gerencia)
+   Tres ofertas de concesionarios para un camión frigorífico nuevo de 18 t,
+   por si se decide sustituir el CAM-11.
+   precio_compra_sin_iva, cuota_leasing_mensual, meses_leasing,
+   valor_residual (lo que se paga al final del leasing para quedarse el
+   camión), consumo_estimado_l100, garantia_anos, plazo_entrega_semanas
+
+
+CÓMO SE UNEN CON LO QUE YA TIENES
+---------------------------------
+   facturas_rutas.id_cliente  → Clientes.id_cliente
+   gastos y facturas por fecha → Calendar.Date
+
+FORMATO DEL CSV
+---------------
+   Separador: punto y coma (;) · Decimales: coma (,) · Fechas: DD/MM/AAAA · UTF-8

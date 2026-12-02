@@ -1,0 +1,112 @@
+NORTE LOGÍSTICA · DATOS DE LA FASE 1 (Power Query)
+==================================================
+
+Datos ficticios generados para un proyecto de aprendizaje. Cualquier parecido con
+empresas o personas reales es pura casualidad.
+
+Periodo: un año completo, del 01/11/2025 al 31/10/2026.
+Almacén: Ourense.
+
+Como en una empresa de verdad, cada archivo viene de un departamento distinto
+y no todos tienen el mismo formato. Y, como en la vida real, los datos pueden
+traer fallos. Encontrarlos y limpiarlos es parte del trabajo. 😉
+
+
+ARCHIVOS
+--------
+
+1. clientes.xlsx  (departamento Comercial)
+   id_cliente ......... código del cliente (CLI-01, CLI-02...)
+   empresa, ciudad, provincia, sector
+   tipo_cliente ....... Prioritario (farmacias, alimentación fresca...) o Normal
+   fecha_alta ......... desde cuándo es cliente
+
+2. envios.csv  (exportado del programa de tráfico)
+   id_envio ........... código del envío
+   fecha_salida ....... día en que sale de Ourense
+   id_cliente ......... llave hacia clientes.xlsx
+   id_camion .......... llave hacia camiones.xlsx
+   id_conductor ....... llave hacia empleados.xlsx (es un id_empleado)
+   tipo_envio ......... Paquetería, Palet o Refrigerado
+   bultos, peso_kg, distancia_km (aprox. desde Ourense)
+   fecha_entrega_prevista / fecha_entrega_real
+   importe_facturado .. lo que COBRA Norte Logística por el envío, en euros y SIN IVA
+   estado ............. Entregado o En tránsito
+   Nota: aquí están los envíos de clientes. Además, los camiones hacen rutas
+   regulares de reparto que se facturan por contrato mensual (llegarán en la fase 2).
+
+3. empleados.xlsx  (Recursos Humanos)
+   id_empleado, nombre, apellidos, departamento, puesto
+   categoria_convenio . categoría profesional
+   tipo_contrato, fecha_alta, turno
+   id_camion_habitual . camión que lleva normalmente cada conductor/a
+                        (vacío en el resto de puestos y en los 2 conductores
+                        correturnos, que cubren vacaciones y ausencias)
+   salario_base_mensual, grat_actividad, grat_transporte (euros al mes)
+   num_pagas .......... número de pagas al año
+   Nota: los conceptos salariales siguen la estructura del convenio provincial
+   de transporte de mercancías de Ourense (salario base + gratificación de
+   actividad + gratificación de transporte). El último convenio publicado es el
+   de 2013-2014 y sus tablas han quedado por debajo del Salario Mínimo, así que
+   las cantidades son ficticias, actualizadas y por encima del SMI.
+
+4. ausencias.xlsx  (Recursos Humanos)
+   id_ausencia, id_empleado
+   tipo ............... Vacaciones, Asuntos propios o Permiso retribuido
+   fecha_inicio, fecha_fin, dias
+   Nota: 30 días naturales de vacaciones al año, como en los convenios gallegos
+   del sector.
+
+5. jornadas_tacografo.csv  (descarga del tacógrafo digital)
+   id_jornada, fecha, id_empleado, id_camion
+   hora_inicio, hora_fin
+   horas_conduccion ... horas al volante
+   horas_pausa ........ pausas durante la conducción
+   horas_otros_trabajos  carga, descarga y otras tareas
+   km_recorridos
+   Normas (Reglamento CE 561/2006): máximo 9 h de conducción al día (10 h como
+   mucho dos veces por semana), 56 h a la semana y 90 h en dos semanas.
+   Pausa de al menos 45 minutos después de 4,5 h de conducción.
+
+6. camiones.xlsx  (departamento de Flota)
+   id_camion, matricula, tipo (Furgoneta, Rígido, Tráiler, Frigorífico)
+   uso_principal, marca, modelo, anio_matriculacion, fecha_matriculacion
+   mma_kg ............. masa máxima autorizada
+   capacidad_kg ....... carga útil
+   km_totales ......... cuentakilómetros a 31/10/2026
+   fecha_proxima_itv
+   Nota ITV: más de 3.500 kg → anual hasta los 10 años y semestral después.
+   Hasta 3.500 kg → cada 2 años de los 2 a los 6 años, anual de 6 a 10 y
+   semestral a partir de los 10.
+
+7. repostajes.csv  (tarjeta de combustible)
+   id_repostaje, fecha, id_camion, litros, precio_litro, importe (euros)
+   km_cuentakilometros  kilómetros del camión al repostar
+   gasolinera
+
+8. mantenimiento.xlsx  (Taller)
+   id_mantenimiento, fecha, id_camion
+   tipo ............... Cambio de aceite y filtros, Neumáticos, ITV, Revisión
+                        general, Revisión equipo de frío o Avería
+   km, coste (euros), taller, descripcion
+
+
+CÓMO SE UNEN LAS TABLAS (las llaves)
+------------------------------------
+   envios.id_cliente          → clientes.id_cliente
+   envios.id_camion           → camiones.id_camion
+   envios.id_conductor        → empleados.id_empleado
+   empleados.id_camion_habitual → camiones.id_camion
+   jornadas.id_empleado       → empleados.id_empleado
+   jornadas.id_camion         → camiones.id_camion
+   ausencias.id_empleado      → empleados.id_empleado
+   repostajes.id_camion       → camiones.id_camion
+   mantenimiento.id_camion    → camiones.id_camion
+
+
+FORMATO DE LOS CSV
+------------------
+   Separador: punto y coma (;)
+   Decimales: coma (,)
+   Fechas: DD/MM/AAAA
+   Codificación: UTF-8

@@ -1,0 +1,173 @@
+﻿id_factura;fecha;id_cliente;ruta;importe_sin_iva;tipo_iva
+FR-2025-0001;30/11/2025;CLI-06;Ruta Lugo - Ourense dos días por semana;4717,09;21
+FR-2025-0002;30/11/2025;CLI-07;Ruta Vigo - Ourense (palet);8618,62;21
+FR-2025-0003;30/11/2025;CLI-09;Paquetería Ourense - Santiago tres días por semana;3032,04;21
+FR-2025-0004;30/11/2025;CLI-13;Reparto diario Ourense - Ponferrada (refrigerado y palet);15231,05;21
+FR-2025-0005;30/11/2025;CLI-16;Reparto Xinzo - Ourense - Vigo (refrigerado);6798,91;21
+FR-2025-0006;30/11/2025;CLI-17;Reparto de materiales en la provincia de Ourense;5773,35;21
+FR-2025-0007;30/11/2025;CLI-18;Ruta O Barco - Ourense - Vigo (palet);7988,71;21
+FR-2025-0008;30/11/2025;CLI-19;Recogida diaria en Lalín y reparto en Galicia (refrigerado);12119,07;21
+FR-2025-0009;30/11/2025;CLI-20;Ruta Vilagarcía - Ourense (refrigerado);8039,07;21
+FR-2025-0010;30/11/2025;CLI-21;Reparto diario a farmacias de Vigo;4906,23;21
+FR-2025-0011;30/11/2025;CLI-25;Reparto diario Ourense - Ferrol (refrigerado);13236,21;21
+FR-2025-0012;30/11/2025;CLI-27;Ruta Ourense - Lugo tres días por semana;9910,41;21
+FR-2025-0013;30/11/2025;CLI-30;Recogida en Ribadavia dos días por semana;4398,16;21
+FR-2025-0014;30/11/2025;CLI-36;Ruta Ponferrada - Ourense - Vigo (refrigerado);8956,89;21
+FR-2025-0015;31/12/2025;CLI-06;Ruta Lugo - Ourense dos días por semana;5398,15;21
+FR-2025-0016;31/12/2025;CLI-07;Ruta Vigo - Ourense (palet);9842,59;21
+FR-2025-0017;31/12/2025;CLI-09;Paquetería Ourense - Santiago tres días por semana;3451,13;21
+FR-2025-0018;31/12/2025;CLI-13;Reparto diario Ourense - Ponferrada (refrigerado y palet);18037,25;21
+FR-2025-0019;31/12/2025;CLI-16;Reparto Xinzo - Ourense - Vigo (refrigerado);7668,19;21
+FR-2025-0020;31/12/2025;CLI-17;Reparto de materiales en la provincia de Ourense;6661,64;21
+FR-2025-0021;31/12/2025;cli-18;Ruta O Barco - Ourense - Vigo (palet);8731,92;21
+FR-2025-0022;31/12/2025;CLI-19;Recogida diaria en Lalín y reparto en Galicia (refrigerado);13212,47;21
+FR-2025-0023;31/12/2025;CLI-20;Ruta Vilagarcía - Ourense (refrigerado);8787,81;21
+FR-2025-0024;31/12/2025;CLI-21;Reparto diario a farmacias de Vigo;5548,25;21
+FR-2025-0025;31/12/2025;CLI-25;Reparto diario Ourense - Ferrol (refrigerado);15440,96;21
+FR-2025-0026;31/12/2025;CLI-27;Ruta Ourense - Lugo tres días por semana;11489,94;21
+FR-2025-0027;31/12/2025;CLI-30;Recogida en Ribadavia dos días por semana;4898,96;21
+FR-2025-0028;31/12/2025;CLI-36;Ruta Ponferrada - Ourense - Vigo (refrigerado);9922,57;21
+FR-2026-0029;31/01/2026;CLI-06;Ruta Lugo - Ourense dos días por semana;4284,07;21
+FR-2026-0030;31/01/2026;CLI-07;Ruta Vigo - Ourense (palet);7990,75;21
+FR-2026-0031;31/01/2026;CLI-09;Paquetería Ourense - Santiago tres días por semana;2767,56;21
+FR-2026-0032;31/01/2026;CLI-13;Reparto diario Ourense - Ponferrada (refrigerado y palet);14455,06;21
+FR-2026-0033;31/01/2026;CLI-16;Reparto Xinzo - Ourense - Vigo (refrigerado);6367,68;21
+FR-2026-0034;31/01/2026;CLI-17;Reparto de materiales en la provincia de Ourense;5562,47;21
+FR-2026-0035;31/01/2026;CLI-18;Ruta O Barco - Ourense - Vigo (palet);7429,34;21
+FR-2026-0036;31/01/2026;CLI-19;Recogida diaria en Lalín y reparto en Galicia (refrigerado);11140,24;21
+FR-2026-0037;31/01/2026;CLI-20;Ruta Vilagarcía - Ourense (refrigerado);7235,09;21
+FR-2026-0038;31/01/2026;CLI-21;Reparto diario a farmacias de Vigo;4559,83;21
+FR-2026-0039;31/01/2026;CLI-25;Reparto diario Ourense - Ferrol (refrigerado);12812,55;21
+FR-2026-0040;31/01/2026;CLI-27;Ruta Ourense - Lugo tres días por semana;8970,65;21
+FR-2026-0041;31/01/2026;CLI-30;Recogida en Ribadavia dos días por semana;4092,87;21
+FR-2026-0042;31/01/2026;CLI-36;Ruta Ponferrada - Ourense - Vigo (refrigerado);8121,48;21
+FR-2026-0043;28/02/2026;CLI-06;Ruta Lugo - Ourense dos días por semana;4548,89;21
+FR-2026-0044;28/02/2026;CLI-07;Ruta Vigo - Ourense (palet);8085,82;21
+FR-2026-0045;28/02/2026;CLI-09;Paquetería Ourense - Santiago tres días por semana;2888,43;21
+FR-2026-0046;28/02/2026;CLI-13;Reparto diario Ourense - Ponferrada (refrigerado y palet);14434,74;21
+FR-2026-0047;28/02/2026;CLI-16;Reparto Xinzo - Ourense - Vigo (refrigerado);6487,24;21
+FR-2026-0048;28/02/2026;CLI-17;Reparto de materiales en la provincia de Ourense;5463,49;21
+FR-2026-0049;28/02/2026;CLI-18;Ruta O Barco - Ourense - Vigo (palet);7257,01;21
+FR-2026-0050;28/02/2026;CLI-19;Recogida diaria en Lalín y reparto en Galicia (refrigerado);11305,72;21
+FR-2026-0051;28/02/2026;CLI-20;Ruta Vilagarcía - Ourense (refrigerado);7412,72;21
+FR-2026-0052;28/02/2026;CLI-21;Reparto diario a farmacias de Vigo;4760,24;21
+FR-2026-0053;28/02/2026;CLI-25;Reparto diario Ourense - Ferrol (refrigerado);12863,42;21
+FR-2026-0054;28/02/2026;CLI-27;Ruta Ourense - Lugo tres días por semana;9203,91;21
+FR-2026-0055;28/02/2026;CLI-30;Recogida en Ribadavia dos días por semana;4104,16;21
+FR-2026-0056;28/02/2026;;Ruta Ponferrada - Ourense - Vigo (refrigerado);8093,15;21
+FR-2026-0057;31/03/2026;CLI-06;Ruta Lugo - Ourense dos días por semana;4762,88;21
+FR-2026-0058;31/03/2026;CLI-07;Ruta Vigo - Ourense (palet);8382,13;21
+FR-2026-0059;31/03/2026;CLI-09;Paquetería Ourense - Santiago tres días por semana;2888,09;21
+FR-2026-0060;31/03/2026;CLI-13;Reparto diario Ourense - Ponferrada (refrigerado y palet);15244,38;21
+FR-2026-0061;31/03/2026;CLI-16;Reparto Xinzo - Ourense - Vigo (refrigerado);6940,62;21
+FR-2026-0062;31/03/2026;CLI-17;Reparto de materiales en la provincia de Ourense;5950,42;21
+FR-2026-0063;31/03/2026;CLI-18;Ruta O Barco - Ourense - Vigo (palet);7980,97;21
+FR-2026-0064;31/03/2026;CLI-19;Recogida diaria en Lalín y reparto en Galicia (refrigerado);12124,12;21
+FR-2026-0065;31/03/2026;CLI-20;Ruta Vilagarcía - Ourense (refrigerado);8073,1;21
+FR-2026-0066;31/03/2026;CLI-21;Reparto diario a farmacias de Vigo;5026,46;21
+FR-2026-0067;31/03/2026;CLI-25;Reparto diario Ourense - Ferrol (refrigerado);13664,05;21
+FR-2026-0068;31/03/2026;CLI-27;Ruta Ourense - Lugo tres días por semana;9828,26;21
+FR-2026-0069;31/03/2026;CLI-30;Recogida en Ribadavia dos días por semana;4413,15;21
+FR-2026-0070;31/03/2026;CLI-34;Reparto Ourense - Oviedo (refrigerado y palet);10982,21;21
+FR-2026-0071;31/03/2026;CLI-36;Ruta Ponferrada - Ourense - Vigo (refrigerado);8481,7;21
+FR-2026-0072;30/04/2026;CLI-06;Ruta Lugo - Ourense dos días por semana;4841,36;21
+FR-2026-0073;30/04/2026;CLI-07;Ruta Vigo - Ourense (palet);8308,28;21
+FR-2026-0074;30/04/2026;CLI-09;Paquetería Ourense - Santiago tres días por semana;2910,83;21
+FR-2026-0075;30/04/2026;CLI-13;Reparto diario Ourense - Ponferrada (refrigerado y palet);15768,52;21
+FR-2026-0076;30/04/2026;CLI-16;Reparto Xinzo - Ourense - Vigo (refrigerado);6827,5;21
+FR-2026-0077;30/04/2026;CLI-17;Reparto de materiales en la provincia de Ourense;6024,14;21
+FR-2026-0078;30/04/2026;CLI-18;Ruta O Barco - Ourense - Vigo (palet);7977,14;21
+FR-2026-0079;30/04/2026;CLI-19;Recogida diaria en Lalín y reparto en Galicia (refrigerado);11631,9;21
+FR-2026-0080;30/04/2026;CLI-20;Ruta Vilagarcía - Ourense (refrigerado);7881,01;21
+FR-2026-0081;30/04/2026;CLI-21;Reparto diario a farmacias de Vigo;4929,74;21
+FR-2026-0082;30/04/2026;CLI-25;Reparto diario Ourense - Ferrol (refrigerado);13569,84;21
+FR-2026-0083;30/04/2026;CLI-27;Ruta Ourense - Lugo tres días por semana;9931,51;21
+FR-2026-0084;30/04/2026;CLI-30;Recogida en Ribadavia dos días por semana;4408,97;21
+FR-2026-0085;30/04/2026;CLI-34;Reparto Ourense - Oviedo (refrigerado y palet);10770,63;21
+FR-2026-0086;30/04/2026;CLI-36;Ruta Ponferrada - Ourense - Vigo (refrigerado);8482,92;21
+FR-2026-0087;31/05/2026;CLI-06;Ruta Lugo - Ourense dos días por semana;4791,87;21
+FR-2026-0088;31/05/2026;CLI-07;Ruta Vigo - Ourense (palet);8534,25;21
+FR-2026-0089;31/05/2026;CLI-09;Paquetería Ourense - Santiago tres días por semana;3015,7;21
+FR-2026-0090;31/05/2026;CLI-13;Reparto diario Ourense - Ponferrada (refrigerado y palet);15505,27;21
+FR-2026-0091;31/05/2026;CLI-16;Reparto Xinzo - Ourense - Vigo (refrigerado);4756,43;21
+FR-2026-0091;31/05/2026;CLI-16;Reparto Xinzo - Ourense - Vigo (refrigerado);4756,43;21
+FR-2026-0092;31/05/2026;CLI-17;Reparto de materiales en la provincia de Ourense;5847,22;21
+FR-2026-0093;31/05/2026;CLI-18;Ruta O Barco - Ourense - Vigo (palet);7831,14;21
+FR-2026-0094;31/05/2026;CLI-19;Recogida diaria en Lalín y reparto en Galicia (refrigerado);12141,94;21
+FR-2026-0095;31/05/2026;CLI-20;Ruta Vilagarcía - Ourense (refrigerado);7792,84;21
+FR-2026-0096;31/05/2026;CLI-21;Reparto diario a farmacias de Vigo;4947,98;21
+FR-2026-0097;31/05/2026;CLI-25;Reparto diario Ourense - Ferrol (refrigerado);13786,05;21
+FR-2026-0098;31/05/2026;CLI-27;Ruta Ourense - Lugo tres días por semana;9817,76;21
+FR-2026-0099;31/05/2026;CLI-30;Recogida en Ribadavia dos días por semana;4495,53;21
+FR-2026-0100;31/05/2026;CLI-34;Reparto Ourense - Oviedo (refrigerado y palet);10894,26;21
+FR-2026-0101;31/05/2026;CLI-36;Ruta Ponferrada - Ourense - Vigo (refrigerado);5393,07;21
+FR-2026-0102;30/06/2026;CLI-06;Ruta Lugo - Ourense dos días por semana;4864,3;21
+FR-2026-0103;30/06/2026;CLI-07;Ruta Vigo - Ourense (palet);8998,94;21
+FR-2026-0104;30/06/2026;CLI-09;Paquetería Ourense - Santiago tres días por semana;3103,07;21
+FR-2026-0105;30/06/2026;CLI-13;Reparto diario Ourense - Ponferrada (refrigerado y palet);15549,96;21
+FR-2026-0106;30/06/2026;CLI-16;Reparto Xinzo - Ourense - Vigo (refrigerado);5034,17;21
+FR-2026-0107;30/06/2026;CLI-17;Reparto de materiales en la provincia de Ourense;5902,61;21
+FR-2026-0108;30/06/2026;CLI-18;Ruta O Barco - Ourense - Vigo (palet);8033,89;21
+FR-2026-0109;30/06/2026;CLI-19;Recogida diaria en Lalín y reparto en Galicia (refrigerado);11983,71;21
+FR-2026-0110;30/06/2026;CLI-21;Reparto diario a farmacias de Vigo;5231,57;21
+FR-2026-0111;30/06/2026;CLI-25;Reparto diario Ourense - Ferrol (refrigerado);14030,31;21
+FR-2026-0112;30/06/2026;CLI-27;Ruta Ourense - Lugo tres días por semana;9895,18;21
+FR-2026-0113;30/06/2026;CLI-30;Recogida en Ribadavia dos días por semana;4552,45;21
+FR-2026-0114;30/06/2026;CLI-34;Reparto Ourense - Oviedo (refrigerado y palet);11244,08;21
+FR-2026-0115;30/06/2026;CLI-36;Ruta Ponferrada - Ourense - Vigo (refrigerado);5460,38;21
+FR-2026-0116;31/07/2026;CLI-06;Ruta Lugo - Ourense dos días por semana;4812,53;21
+FR-2026-0117;31/07/2026;CLI-07;Ruta Vigo - Ourense (palet);9037,15;21
+FR-2026-0118;31/07/2026;CLI-09;Paquetería Ourense - Santiago tres días por semana;3110,52;21
+FR-2026-0119;31/07/2026;CLI-13;Reparto diario Ourense - Ponferrada (refrigerado y palet);16622,06;21
+FR-2026-0120;31/07/2026;CLI-16;Reparto Xinzo - Ourense - Vigo (refrigerado);5013,23;21
+FR-2026-0121;31/07/2026;CLI-17;Reparto de materiales en la provincia de Ourense;6241,69;21
+FR-2026-0122;31/07/2026;CLI-18;Ruta O Barco - Ourense - Vigo (palet);8182,88;21
+FR-2026-0123;31/07/2026;CLI-19;Recogida diaria en Lalín y reparto en Galicia (refrigerado);12552,2;21
+FR-2026-0124;31/07/2026;CLI-21;Reparto diario a farmacias de Vigo;5125,12;21
+FR-2026-0125;31/07/2026;CLI-25;Reparto diario Ourense - Ferrol (refrigerado);14197,69;21
+FR-2026-0126;31/07/2026;CLI-27;Ruta Ourense - Lugo tres días por semana;10396,56;21
+FR-2026-0127;31/07/2026;CLI-30;Recogida en Ribadavia dos días por semana;4565,08;21
+FR-2026-0128;31/07/2026;CLI-34;Reparto Ourense - Oviedo (refrigerado y palet);11036,27;21
+FR-2026-0129;31/07/2026;CLI-36;Ruta Ponferrada - Ourense - Vigo (refrigerado);5544,68;21
+FR-2026-0130;31/08/2026;CLI-06;Ruta Lugo - Ourense dos días por semana;4064,37 €;21
+FR-2026-0131;31/08/2026;CLI-07;Ruta Vigo - Ourense (palet);7474,17;21
+FR-2026-0132;31/08/2026;CLI-09;Paquetería Ourense - Santiago tres días por semana;2588,63;21
+FR-2026-0133;31/08/2026;CLI-13;Reparto diario Ourense - Ponferrada (refrigerado y palet);13196,32;21
+FR-2026-0134;31/08/2026;CLI-16;Reparto Xinzo - Ourense - Vigo (refrigerado);4218,68;21
+FR-2026-0135;31/08/2026;CLI-17;Reparto de materiales en la provincia de Ourense;5137,64;21
+FR-2026-0136;31/08/2026;CLI-18;Ruta O Barco - Ourense - Vigo (palet);6751,69;21
+FR-2026-0137;31/08/2026;CLI-19;Recogida diaria en Lalín y reparto en Galicia (refrigerado);10298,87;21
+FR-2026-0138;31/08/2026;CLI-21;Reparto diario a farmacias de Vigo;4241,04;21
+FR-2026-0139;31/08/2026;CLI-25;Reparto diario Ourense - Ferrol (refrigerado);11397,62;21
+FR-2026-0140;31/08/2026;CLI-27;Ruta Ourense - Lugo tres días por semana;8585,56;21
+FR-2026-0141;31/08/2026;CLI-30;Recogida en Ribadavia dos días por semana;3647,24;21
+FR-2026-0142;31/08/2026;CLI-34;Reparto Ourense - Oviedo (refrigerado y palet);9497,38;21
+FR-2026-0143;31/08/2026;CLI-36;Ruta Ponferrada - Ourense - Vigo (refrigerado);4416,23;21
+FR-2026-0144;30/09/2026;CLI-06;Ruta Lugo - Ourense dos días por semana;4780,46;21
+FR-2026-0145;30/09/2026;CLI-07;Ruta Vigo - Ourense (palet);8384,97;21
+FR-2026-0146;30/09/2026;CLI-09;Paquetería Ourense - Santiago tres días por semana;3055,97;21
+FR-2026-0147;30/09/2026;CLI-13;Reparto diario Ourense - Ponferrada (refrigerado y palet);15498,29;21
+FR-2026-0148;30/09/2026;CLI-16;Reparto Xinzo - Ourense - Vigo (refrigerado);4831,36;21
+FR-2026-0149;30/09/2026;CLI-17;Reparto de materiales en la provincia de Ourense;5834,79;21
+FR-2026-0150;30/09/2026;CLI-18;Ruta O Barco - Ourense - Vigo (palet);76928,4;21
+FR-2026-0151;30/09/2026;CLI-19;Recogida diaria en Lalín y reparto en Galicia (refrigerado);12074,98;21
+FR-2026-0152;30/09/2026;CLI-21;Reparto diario a farmacias de Vigo;5055,48;21
+FR-2026-0153;30/09/2026;CLI-25;Reparto diario Ourense - Ferrol (refrigerado);13315,48;21
+FR-2026-0154;30/09/2026;CLI-27;Ruta Ourense - Lugo tres días por semana;9999,11;21
+FR-2026-0155;30/09/2026;CLI-30;Recogida en Ribadavia dos días por semana;4328,32;21
+FR-2026-0156;30/09/2026;CLI-34;Reparto Ourense - Oviedo (refrigerado y palet);10743,3;21
+FR-2026-0157;30/09/2026;CLI-36;Ruta Ponferrada - Ourense - Vigo (refrigerado);5258,48;21
+FR-2026-0158;31/10/2026;CLI-06;Ruta Lugo - Ourense dos días por semana;5066,53;21
+FR-2026-0159;31/10/2026;CLI-07;Ruta Vigo - Ourense (palet);8721,23;21
+FR-2026-0160;31/10/2026;CLI-09;Paquetería Ourense - Santiago tres días por semana;3208,78;21
+FR-2026-0161;31/10/2026;CLI-13;Reparto diario Ourense - Ponferrada (refrigerado y palet);15862,12;21
+FR-2026-0162;31/10/2026;CLI-16;Reparto Xinzo - Ourense - Vigo (refrigerado);4918,95;21
+FR-2026-0163;31/10/2026;CLI-17;Reparto de materiales en la provincia de Ourense;6205,12;21
+FR-2026-0164;31/10/2026;CLI-18;Ruta O Barco - Ourense - Vigo (palet);8039,67;21
+FR-2026-0165;31/10/2026;CLI-19;Recogida diaria en Lalín y reparto en Galicia (refrigerado);12410,52;21
+FR-2026-0166;31/10/2026;CLI-21;Reparto diario a farmacias de Vigo;5229,87;21
+FR-2026-0167;31/10/2026;CLI-25;Reparto diario Ourense - Ferrol (refrigerado);13990,34;21
+FR-2026-0168;31/10/2026;CLI-27;Ruta Ourense - Lugo tres días por semana;10356,68;21
+FR-2026-0169;31/10/2026;CLI-30;Recogida en Ribadavia dos días por semana;4586,41;21
+FR-2026-0170;31/10/2026;CLI-34;Reparto Ourense - Oviedo (refrigerado y palet);11450,73;21
+FR-2026-0171;31/10/2026;CLI-36;Ruta Ponferrada - Ourense - Vigo (refrigerado);5583,03;21

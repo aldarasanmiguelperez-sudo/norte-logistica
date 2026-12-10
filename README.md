@@ -19,7 +19,7 @@ Lo hice para aprender análisis de datos desde la base, con **Excel, Power Query
 
 ---
 
-📔 [Diario del proyecto](docs/diario_norte_logistica.md) · 🗂️ [Registro de incidencias](docs/registro_incidencias.pdf)
+📔 [Diario del proyecto](docs/diario_norte_logistica.md) · 🗂️ [Registro de incidencias](docs/registro_incidencias.pdf) · 📋 [Fichas de indicadores](docs/fichas_indicadores.md)
 
 ---
 
@@ -130,7 +130,8 @@ norte-logistica/
 └── docs/
     ├── diario_norte_logistica.md               ← diario del proyecto, día a día (13 días)
     ├── registro_incidencias (.pdf y .docx)     ← errores encontrados, decisiones y lecciones
-    └── registro_incidencias_sql.md             ← errores y lecciones con SQL
+    ├── registro_incidencias_sql.md             ← errores y lecciones con SQL
+    └── fichas_indicadores.md                   ← fichas de los indicadores clave (KPI)
 ```
 
 > ℹ️ Las consultas de Power Query del Excel apuntan a las carpetas de mi ordenador. Si descargas el proyecto y quieres actualizar los datos, cambia la ruta de origen de cada consulta a tu carpeta `datos/`.
